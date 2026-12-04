@@ -1,0 +1,11 @@
+﻿PULSO RADIO v0.1.0 — Windows 11 de 64 bits
+
+1. Extrae el ZIP completo y abre PulsoRadio.exe.
+2. Pon música en tu reproductor. Pulso visualiza la salida de audio actual.
+3. En Letras puedes activar LRCLIB o cargar un .lrc. LRCLIB solo recibe título,
+   artista y duración si tú activas la búsqueda. Nunca se le envía audio.
+4. Arrastra la esquina de un panel para redimensionarlo o su encabezado
+   para moverlo. Pulsa Restablecer para volver al diseño original.
+
+No necesitas instalar Pulso. Este ejecutable no está firmado.
+Comprueba que procede de la publicación del proyecto y verifica su SHA-256.
